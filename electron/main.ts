@@ -51,6 +51,7 @@ function createWindow() {
     height: 800,
     minWidth: 900,
     minHeight: 600,
+    title: 'AuraWall',
     icon: path.join(process.env.VITE_PUBLIC, 'electron-vite.svg'),
     frame: false, 
     transparent: true,
